@@ -1,0 +1,17 @@
+{
+  "name": "pine-ui-monorepo",
+  "private": true,
+  "packageManager": "pnpm@12.21.0",
+  "scripts": {
+    "build": "pnpm --filter @pine/ui build && pnpm --filter @pine/docs build && pnpm --filter @pine/playground build",
+    "build:ui": "pnpm --filter @pine/ui build",
+    "dev:ui": "pnpm --filter @pine/ui dev",
+    "dev:docs": "pnpm --filter @pine/docs dev",
+    "dev:playground": "pnpm --filter @pine/playground dev",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @pine/ui test",
+    "storybook": "pnpm --filter @pine/ui storybook",
+    "build-storybook": "pnpm --filter @pine/ui build-storybook",
+    "publish:ui": "pnpm --filter @pine/ui build && pnpm --filter @pine/ui publish --access public"
+  }
+}
