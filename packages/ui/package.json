@@ -1,5 +1,5 @@
 {
-  "name": "@pine/ui",
+  "name": "@risewise/pine-ui",
   "version": "0.1.0",
   "description": "Lightweight, accessible, minimalist React UI component library built on Base UI and Tailwind CSS.",
   "type": "module",
