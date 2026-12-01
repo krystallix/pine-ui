@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Badge } from "@pine/ui";
+import { Badge } from "@risewise/pine-ui";
 import { CodeBlock } from "../../../components/code-block";
 import { ComponentPreview } from "../../../components/component-previews";
 import { DocsShell } from "../../../components/docs-shell";

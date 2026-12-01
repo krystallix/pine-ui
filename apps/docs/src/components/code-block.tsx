@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { Check, Copy } from "lucide-react";
-import { Button, cn } from "@pine/ui";
+import { Button, cn } from "@risewise/pine-ui";
 import { SyntaxHighlight } from "./syntax-highlight";
 
 export interface CodeBlockProps {

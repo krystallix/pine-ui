@@ -26,7 +26,7 @@ ENV NEXT_TELEMETRY_DISABLED=1
 ENV NODE_ENV=production
 ENV pnpm_config_verify_deps_before_run=false
 
-RUN pnpm --filter @pine/ui build
+RUN pnpm --filter @risewise/pine-ui build
 RUN pnpm --filter @pine/docs build
 
 # Runner stage (production image)

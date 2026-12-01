@@ -4,7 +4,7 @@ import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowLeft, ArrowRight, Menu, Moon, Sun, X } from "lucide-react";
-import { Badge, Button, cn } from "@pine/ui";
+import { Badge, Button, cn } from "@risewise/pine-ui";
 import { getPrevNext, NAV_GROUPS } from "../lib/nav";
 
 export interface TocItem {

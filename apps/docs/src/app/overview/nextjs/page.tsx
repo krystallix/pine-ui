@@ -46,7 +46,7 @@ export default function NextJsPage() {
           <code className="font-mono text-xs text-foreground">globals.css</code>{" "}
           containing{" "}
           <code className="font-mono text-xs text-foreground">
-            @import &quot;@pine/ui/theme.css&quot;;
+            @import &quot;@risewise/pine-ui/theme.css&quot;;
           </code>
           .
         </p>
@@ -114,7 +114,7 @@ import {
   Input,
   Label,
   Switch,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export default function SettingsPage() {
   const [snapToGrid, setSnapToGrid] = React.useState(true);

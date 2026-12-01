@@ -90,7 +90,7 @@ import {
   TooltipContent,
   TooltipProvider,
   TooltipTrigger,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export default function PlaygroundPage() {
   const [dark, setDark] = React.useState(false);
@@ -109,7 +109,7 @@ export default function PlaygroundPage() {
               <span className="text-sm font-semibold tracking-tight">
                 Piné UI Playground
               </span>
-              <Badge variant="neutral">@pine/ui 0.1.0</Badge>
+              <Badge variant="neutral">@risewise/pine-ui 0.1.0</Badge>
             </div>
             <Button
               variant="outline"

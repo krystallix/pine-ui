@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { Check, Copy, Moon, Sun } from "lucide-react";
-import { Button, Tabs, TabsContent, TabsList, TabsTrigger, cn } from "@pine/ui";
+import { Button, Tabs, TabsContent, TabsList, TabsTrigger, cn } from "@risewise/pine-ui";
 import { SyntaxHighlight } from "./syntax-highlight";
 
 export interface PreviewFrameProps {

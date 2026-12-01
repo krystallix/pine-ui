@@ -92,7 +92,7 @@ import {
   TooltipContent,
   TooltipProvider,
   TooltipTrigger,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function ComponentPreview({ slug }: { slug: string }) {
   const [showGrid, setShowGrid] = React.useState(true);

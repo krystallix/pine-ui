@@ -114,12 +114,12 @@ export default function ThemingPage() {
         </h2>
         <p className="text-sm leading-relaxed text-muted-foreground">
           Override any semantic variable after importing{" "}
-          <code className="font-mono text-xs text-foreground">@pine/ui/theme.css</code>{" "}
+          <code className="font-mono text-xs text-foreground">@risewise/pine-ui/theme.css</code>{" "}
           to adapt the palette or radius scale to your application.
         </p>
         <CodeBlock
           filename="app/globals.css"
-          code={`@import "@pine/ui/theme.css";
+          code={`@import "@risewise/pine-ui/theme.css";
 
 :root {
   --radius-md: 0.375rem;

@@ -42,7 +42,7 @@ export default function CustomizationPage() {
         </p>
         <CodeBlock
           filename="custom-button.tsx"
-          code={`import { Button } from "@pine/ui";
+          code={`import { Button } from "@risewise/pine-ui";
 
 export function FullWidthAction() {
   return (
@@ -66,7 +66,7 @@ export function FullWidthAction() {
         </p>
         <CodeBlock
           filename="stateful-tab.tsx"
-          code={`import { TabsTrigger } from "@pine/ui";
+          code={`import { TabsTrigger } from "@risewise/pine-ui";
 
 <TabsTrigger
   value="simulate"
@@ -91,7 +91,7 @@ export function FullWidthAction() {
         <CodeBlock
           filename="link-button.tsx"
           code={`import Link from "next/link";
-import { Button } from "@pine/ui";
+import { Button } from "@risewise/pine-ui";
 
 export function DocsLink() {
   return (

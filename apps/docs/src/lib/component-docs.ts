@@ -17,7 +17,7 @@ export const COMPONENT_DOCS: Record<string, ComponentDoc> = {
     description:
       "Triggers an action or event. Wraps Base UI Button with RelayFlow ink-first variants, control heights, and loading state.",
     baseUiPrimitive: "@base-ui/react/button",
-    usageCode: `import { Button } from "@pine/ui";
+    usageCode: `import { Button } from "@risewise/pine-ui";
 import { Play } from "lucide-react";
 
 export function Actions() {
@@ -85,7 +85,7 @@ export function Actions() {
     description:
       "Single-line text field built on Base UI Input with crisp borders, error states, and automatic Base UI Field compatibility.",
     baseUiPrimitive: "@base-ui/react/input",
-    usageCode: `import { Input, Label } from "@pine/ui";
+    usageCode: `import { Input, Label } from "@risewise/pine-ui";
 
 export function SearchField() {
   return (
@@ -132,7 +132,7 @@ export function SearchField() {
     title: "Label",
     description:
       "Accessible form label supporting both standard sans typography and RelayFlow uppercase monospace field annotations.",
-    usageCode: `import { Input, Label } from "@pine/ui";
+    usageCode: `import { Input, Label } from "@risewise/pine-ui";
 
 export function Field() {
   return (
@@ -174,7 +174,7 @@ export function Field() {
     title: "Textarea",
     description:
       "Multi-line text input matching Input border, focus ring, and validation tokens.",
-    usageCode: `import { Label, Textarea } from "@pine/ui";
+    usageCode: `import { Label, Textarea } from "@risewise/pine-ui";
 
 export function NotesField() {
   return (
@@ -219,7 +219,7 @@ export function NotesField() {
   CardFooter,
   CardHeader,
   CardTitle,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function PanelCard() {
   return (
@@ -259,7 +259,7 @@ export function PanelCard() {
     title: "Badge",
     description:
       "Compact monospace status pill designed for live states such as energized, verified, or fault.",
-    usageCode: `import { Badge } from "@pine/ui";
+    usageCode: `import { Badge } from "@risewise/pine-ui";
 
 export function StatusRow() {
   return (
@@ -296,7 +296,7 @@ export function StatusRow() {
     description:
       "Hairline 1px divider built on Base UI Separator for horizontal and vertical section breaks.",
     baseUiPrimitive: "@base-ui/react/separator",
-    usageCode: `import { Separator } from "@pine/ui";
+    usageCode: `import { Separator } from "@risewise/pine-ui";
 
 export function Toolbar() {
   return (
@@ -326,7 +326,7 @@ export function Toolbar() {
     description:
       "Accessible binary or indeterminate checkbox wrapping Base UI Checkbox with crisp ink fills.",
     baseUiPrimitive: "@base-ui/react/checkbox",
-    usageCode: `import { Checkbox, Label } from "@pine/ui";
+    usageCode: `import { Checkbox, Label } from "@risewise/pine-ui";
 
 export function WireOption() {
   return (
@@ -378,7 +378,7 @@ export function WireOption() {
     description:
       "Binary toggle control built on Base UI Switch with smooth thumb translation and ink track fill.",
     baseUiPrimitive: "@base-ui/react/switch",
-    usageCode: `import { Label, Switch } from "@pine/ui";
+    usageCode: `import { Label, Switch } from "@risewise/pine-ui";
 
 export function GridToggle() {
   return (
@@ -434,7 +434,7 @@ export function GridToggle() {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function ExportDialog() {
   return (
@@ -501,7 +501,7 @@ export function ExportDialog() {
   PopoverDescription,
   PopoverTitle,
   PopoverTrigger,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function GridPopover() {
   return (
@@ -560,7 +560,7 @@ export function GridPopover() {
   TooltipContent,
   TooltipProvider,
   TooltipTrigger,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function ActionHint() {
   return (
@@ -613,7 +613,7 @@ export function ActionHint() {
   DropdownMenuItem,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function SheetMenu() {
   return (
@@ -668,7 +668,7 @@ export function SheetMenu() {
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function VoltageSelect() {
   return (
@@ -714,7 +714,7 @@ export function VoltageSelect() {
     description:
       "View switcher built on Base UI Tabs featuring RelayFlow's segmented pill control and an editorial underline variant.",
     baseUiPrimitive: "@base-ui/react/tabs",
-    usageCode: `import { Tabs, TabsContent, TabsList, TabsTrigger } from "@pine/ui";
+    usageCode: `import { Tabs, TabsContent, TabsList, TabsTrigger } from "@risewise/pine-ui";
 
 export function ModeTabs() {
   return (
@@ -757,7 +757,7 @@ export function ModeTabs() {
     title: "Alert",
     description:
       "Inline callout banner for notices, warnings, errors, and verification status matching RelayTest-2.",
-    usageCode: `import { Alert, AlertDescription, AlertTitle } from "@pine/ui";
+    usageCode: `import { Alert, AlertDescription, AlertTitle } from "@risewise/pine-ui";
 import { TriangleAlert } from "lucide-react";
 
 export function WarningBanner() {
@@ -806,7 +806,7 @@ export function WarningBanner() {
   SheetHeader,
   SheetTitle,
   SheetTrigger,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function PreferencesSheet() {
   return (
@@ -864,7 +864,7 @@ export function PreferencesSheet() {
   AlertDialogTitle,
   AlertDialogTrigger,
   Button,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function DeleteConfirm() {
   return (
@@ -911,7 +911,7 @@ export function DeleteConfirm() {
     description:
       "Circular user or entity badge built on Base UI Avatar with graceful fallback rendering.",
     baseUiPrimitive: "@base-ui/react/avatar",
-    usageCode: `import { Avatar, AvatarFallback, AvatarImage } from "@pine/ui";
+    usageCode: `import { Avatar, AvatarFallback, AvatarImage } from "@risewise/pine-ui";
 
 export function UserAvatar() {
   return (
@@ -946,7 +946,7 @@ export function UserAvatar() {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function SpecsAccordion() {
   return (
@@ -985,7 +985,7 @@ export function SpecsAccordion() {
     description:
       "Mutually exclusive option selector built on Base UI RadioGroup and Radio.",
     baseUiPrimitive: "@base-ui/react/radio-group",
-    usageCode: `import { Label, RadioGroup, RadioGroupItem } from "@pine/ui";
+    usageCode: `import { Label, RadioGroup, RadioGroupItem } from "@risewise/pine-ui";
 
 export function RoutingSelector() {
   return (
@@ -1025,7 +1025,7 @@ export function RoutingSelector() {
     description:
       "Range input control built on Base UI Slider with keyboard step support and crisp thumb focus.",
     baseUiPrimitive: "@base-ui/react/slider",
-    usageCode: `import { Label, Slider } from "@pine/ui";
+    usageCode: `import { Label, Slider } from "@risewise/pine-ui";
 
 export function SpeedSlider() {
   return (
@@ -1060,7 +1060,7 @@ export function SpeedSlider() {
     description:
       "Linear task completion indicator built on Base UI Progress.",
     baseUiPrimitive: "@base-ui/react/progress",
-    usageCode: `import { Progress } from "@pine/ui";
+    usageCode: `import { Progress } from "@risewise/pine-ui";
 
 export function VerificationProgress() {
   return <Progress value={72} />;

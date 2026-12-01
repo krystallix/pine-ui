@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Badge, Button, Card, CardContent, CardDescription, CardHeader, CardTitle, Input, Label } from "@pine/ui";
+import { Badge, Button, Card, CardContent, CardDescription, CardHeader, CardTitle, Input, Label } from "@risewise/pine-ui";
 import { CodeBlock } from "../../../components/code-block";
 import { DocsShell } from "../../../components/docs-shell";
 import { PreviewFrame } from "../../../components/preview-frame";
@@ -26,7 +26,7 @@ const QUICK_START_EXAMPLE = `import {
   CardTitle,
   Input,
   Label,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function WorkspaceCard() {
   return (
@@ -76,7 +76,7 @@ export default function QuickStartPage() {
           Installation
         </h2>
         <p className="text-sm leading-relaxed text-muted-foreground">
-          Install <code className="font-mono text-xs text-foreground">@pine/ui</code>{" "}
+          Install <code className="font-mono text-xs text-foreground">@risewise/pine-ui</code>{" "}
           alongside its peer dependencies{" "}
           <code className="font-mono text-xs text-foreground">@base-ui/react</code>{" "}
           and{" "}
@@ -84,7 +84,7 @@ export default function QuickStartPage() {
         </p>
         <CodeBlock
           filename="terminal"
-          code={`pnpm add @pine/ui @base-ui/react lucide-react`}
+          code={`pnpm add @risewise/pine-ui @base-ui/react lucide-react`}
         />
       </section>
 
@@ -102,7 +102,7 @@ export default function QuickStartPage() {
         </p>
         <CodeBlock
           filename="app/globals.css"
-          code={`@import "@pine/ui/theme.css";`}
+          code={`@import "@risewise/pine-ui/theme.css";`}
         />
       </section>
 
@@ -122,10 +122,10 @@ export default function QuickStartPage() {
         </p>
         <CodeBlock
           filename="app/globals.css"
-          code={`@import "@pine/ui/theme.css";
+          code={`@import "@risewise/pine-ui/theme.css";
 
 /* Ensure Tailwind scans Piné UI component classes */
-@source "../node_modules/@pine/ui/dist/**/*.{js,mjs}";`}
+@source "../node_modules/@risewise/pine-ui/dist/**/*.{js,mjs}";`}
         />
       </section>
 
@@ -181,7 +181,7 @@ export default function QuickStartPage() {
   CardTitle,
   Input,
   Label,
-} from "@pine/ui";
+} from "@risewise/pine-ui";
 
 export function WorkspaceCard() {
   return (
@@ -227,7 +227,7 @@ export function WorkspaceCard() {
           code={`"use client";
 
 import * as React from "react";
-import { Button } from "@pine/ui";
+import { Button } from "@risewise/pine-ui";
 
 export function ThemeToggle() {
   const [dark, setDark] = React.useState(false);

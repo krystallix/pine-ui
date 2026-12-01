@@ -16,7 +16,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: "Piné UI — Visual Playground",
-  description: "Local visual testing sandbox for @pine/ui components.",
+  description: "Local visual testing sandbox for @risewise/pine-ui components.",
 };
 
 export default function RootLayout({
